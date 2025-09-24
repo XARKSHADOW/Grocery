@@ -1,0 +1,12 @@
+# Ignore Visual Studio-related files
+.vs/
+
+# Ignore build output folders
+bin/
+obj/
+
+# Ignore NuGet packages
+packages/
+
+# Ignore setup-related files (if unnecessary)
+Setup/
